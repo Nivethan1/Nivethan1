@@ -1,19 +1,15 @@
-# Hi, I'm Nivethan
+### hi.
 
-I build practical software where engineering meets business and finance: tools that someone can install and use today.
+I mostly build things nobody asked for, and occasionally something useful escapes.
 
-**Currently:** building [hushout](https://github.com/Nivethan1/hushout), an open-source Claude Code hook that redacts secrets from
-AI coding-agent tool output before the model sees them.
+**Currently escaping:** [hushout](https://github.com/Nivethan1/hushout): keeps your API keys out of AI coding conversations.
 
-## Projects
-
-| Project | What it is | Stack |
+| | | |
 |---|---|---|
-| [hushout](https://github.com/Nivethan1/hushout) | Redacts API keys and passwords from coding-agent tool output, matching the exact values in your local `.env` files | TypeScript, Node.js |
-| [crm-template](https://github.com/Nivethan1/crm-template) | Forkable CRM for freelancers and small teams: leads, pipeline, rule-based pricing, quotes, invoices. [Live demo](https://crm-template.pages.dev) | React, TypeScript, Supabase |
-| [portfolio-analyzer](https://github.com/Nivethan1/portfolio-analyzer) | CLI that computes CAGR, volatility, Sharpe ratio, beta and drawdown from raw price history | Python, SQLite, NumPy |
-| [mini-shell](https://github.com/Nivethan1/mini-shell) | A small Unix shell: pipes, redirection, background jobs, signal handling | C, POSIX |
+| [hushout](https://github.com/Nivethan1/hushout) | secret redaction for Claude Code | TypeScript |
+| [crm-template](https://github.com/Nivethan1/crm-template) | a CRM you can fork, with a [live demo](https://crm-template.pages.dev) | React · Supabase |
+| [portfolio-analyzer](https://github.com/Nivethan1/portfolio-analyzer) | Sharpe ratios and drawdowns from raw prices | Python · SQLite |
+| [mini-shell](https://github.com/Nivethan1/mini-shell) | a Unix shell, to see what happens between typing and output | C · POSIX |
 
-## Interests
-
-Software engineering · AI-assisted development · developer security · finance · automation
+Interested in AI tooling, security, finance and automation.
+Open to open-source collaboration: hushout's [good first issues](https://github.com/Nivethan1/hushout/labels/good%20first%20issue) are a decent place to start.
